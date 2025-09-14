@@ -2,8 +2,6 @@ import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import api from "../../api/axiosConfig";
 
 
-
-
 export const createServerCart = createAsyncThunk(
   "cart/createServerCart",
   async ({ userId = 1, items }) => {
@@ -93,6 +91,8 @@ const cartSlice = createSlice({
       });
   },
 });
+
+
 
 export const { addToCart, updateQty, removeFromCart, clearCart } = cartSlice.actions;
 export default cartSlice.reducer;
